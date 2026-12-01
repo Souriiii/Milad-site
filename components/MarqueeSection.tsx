@@ -14,6 +14,20 @@ interface MarqueeVideoItem {
 
 const ROW_1_VIDEOS: MarqueeVideoItem[] = [
   {
+    id: 'vid-damac-couture',
+    title: 'Damac Couture by Cavalli',
+    tag: 'Damac Luxury',
+    videoSrc: '/videos/damac_couture.mp4',
+    poster: '/covers/damac_couture.jpg',
+  },
+  {
+    id: 'vid-re-mapbox-01',
+    title: 'AI Map Box — Motion 01',
+    tag: 'Map Box AI',
+    videoSrc: '/videos/re_mapbox_01.mp4',
+    poster: '/covers/re_mapbox_01.jpg',
+  },
+  {
     id: 'vid-f1-ai',
     title: 'F1 Formula One AI Reel',
     tag: 'AI Cinema',
@@ -26,6 +40,13 @@ const ROW_1_VIDEOS: MarqueeVideoItem[] = [
     tag: 'Hermès Paris',
     videoSrc: '/videos/hermes_product.mp4',
     poster: '/covers/hermes_product.jpg',
+  },
+  {
+    id: 'vid-re-jvc',
+    title: 'Real Estate — JVC Dubai',
+    tag: 'AI Motion Reel',
+    videoSrc: '/videos/re_jvc.mp4',
+    poster: '/covers/re_jvc.jpg',
   },
   {
     id: 'vid-beach-front-emaar',
@@ -49,20 +70,6 @@ const ROW_1_VIDEOS: MarqueeVideoItem[] = [
     poster: '/covers/villa_02.jpg',
   },
   {
-    id: 'vid-kerastase-product',
-    title: 'Kérastase Product Film',
-    tag: 'Kérastase',
-    videoSrc: '/videos/kerastase_product.mp4',
-    poster: '/covers/kerastase_product.jpg',
-  },
-  {
-    id: 'vid-cold-explainer',
-    title: 'Cold & Viral Care Explainer',
-    tag: 'Medical Explainer',
-    videoSrc: '/videos/cold_explainer.mp4',
-    poster: '/covers/cold_explainer.jpg',
-  },
-  {
     id: 'vid-basketball-reel',
     title: 'Basketball Energy Reel',
     tag: 'Sports Cinema',
@@ -80,6 +87,20 @@ const ROW_1_VIDEOS: MarqueeVideoItem[] = [
 
 const ROW_2_VIDEOS: MarqueeVideoItem[] = [
   {
+    id: 'vid-re-mapbox-02',
+    title: 'AI Map Box — Motion 02',
+    tag: 'Map Box AI',
+    videoSrc: '/videos/re_mapbox_02.mp4',
+    poster: '/covers/re_mapbox_02.jpg',
+  },
+  {
+    id: 'vid-re-object1',
+    title: 'Real Estate — Object 1',
+    tag: 'AI Motion Reel',
+    videoSrc: '/videos/re_object1.mp4',
+    poster: '/covers/re_object1.jpg',
+  },
+  {
     id: 'vid-zombie-story-love',
     title: 'Zombie Story Love',
     tag: '16:9 AI Cinema',
@@ -87,11 +108,18 @@ const ROW_2_VIDEOS: MarqueeVideoItem[] = [
     poster: '/covers/zombie_story_love.jpg',
   },
   {
-    id: 'vid-flu-vaccination',
-    title: 'Flu Vaccination Campaign',
-    tag: 'Public Health',
-    videoSrc: '/videos/flu_vaccination.mp4',
-    poster: '/covers/flu_vaccination.jpg',
+    id: 'vid-clinic-aimotion',
+    title: 'Clinic — AI Animation & Motion',
+    tag: 'AI Animation',
+    videoSrc: '/videos/clinic_aimotion.mp4',
+    poster: '/covers/clinic_aimotion.jpg',
+  },
+  {
+    id: 'vid-kerastase-product',
+    title: 'Kérastase Product Film',
+    tag: 'Kérastase',
+    videoSrc: '/videos/kerastase_product.mp4',
+    poster: '/covers/kerastase_product.jpg',
   },
   {
     id: 'vid-emaar-beach',
@@ -101,25 +129,11 @@ const ROW_2_VIDEOS: MarqueeVideoItem[] = [
     poster: '/covers/emaar_beach.jpg',
   },
   {
-    id: 'vid-patrick-ta-eyes',
-    title: 'Patrick Ta For Eyes',
-    tag: 'Beauty & Makeup',
-    videoSrc: '/videos/patrick_ta_eyes.mp4',
-    poster: '/covers/patrick_ta_eyes.jpg',
-  },
-  {
     id: 'vid-flu-symptoms',
     title: 'Flu Symptoms Identification',
     tag: 'Clinical Care',
     videoSrc: '/videos/flu_symptoms.mp4',
     poster: '/covers/flu_symptoms.jpg',
-  },
-  {
-    id: 'vid-pediatric-sleep',
-    title: 'Pediatric Sleep Health',
-    tag: 'Pediatric Care',
-    videoSrc: '/videos/pediatric_sleep.mp4',
-    poster: '/covers/pediatric_sleep.jpg',
   },
   {
     id: 'vid-real-estate-o1ne',

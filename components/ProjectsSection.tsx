@@ -12,39 +12,39 @@ export const FEATURED_PROJECTS: ProjectData[] = [
   {
     id: 'project-1',
     number: '01',
-    title: 'Emaar Beachfront & O1NE',
+    title: 'Emaar, O1NE & Damac Couture',
     category: 'Commercial Real Estate · Dubai',
-    client: 'Emaar Properties & O1NE',
+    client: 'Emaar, O1NE & Damac',
     location: 'Dubai Harbour & Coast',
-    driveFileId: '1hJcgqVu70DJj2nfI6em0ZQfxS_vb5SPP', // Beach Front EMAAR.mp4
+    driveFileId: '1img7EdR-R3xADcEU5ftzlqjvQRX5ebNv', // Damac Couture by cavali.mp4
     aspectRatio: '9/16',
     driveLink:
       'https://drive.google.com/drive/folders/10JBuLco9Cx4qEcRPz56xDXP2fDoknhK8?usp=drive_link',
     description:
-      'Flagship commercial film and luxury real estate series for Emaar Beachfront and O1NE developments. High-energy cinematography, precision pacing, and commercial color grading.',
+      'Flagship commercial films and luxury real estate reels for Damac Couture by Cavalli, Emaar Beachfront, O1NE, and private villas. High-energy cinematography and precision color grading.',
     images: {
       col1Top: '/covers/emaar_beach.jpg',
-      col1Bottom: '/covers/real_estate_o1ne.jpg',
-      col2: '/covers/beach_front_emaar.jpg',
+      col1Bottom: '/covers/villa_02.jpg',
+      col2: '/covers/damac_couture.jpg',
     },
   },
   {
     id: 'project-2',
     number: '02',
-    title: 'Architectural Villa & Estates',
-    category: 'Luxury Villa Architecture',
-    client: 'Private Architectural Estates',
+    title: 'AI Motion & Map Box',
+    category: 'Real Estate Map Box & AI Motion',
+    client: 'JVC, Object 1 & AI Motion Lab',
     location: 'Dubai, UAE',
-    driveFileId: '13HIV_rkAx-X15QHkFga9Yc54WwkKM4qJ', // Villa 02.mp4
+    driveFileId: '1l2aOsIrIw433kgN0TgyVr17sT17IqkqI', // Real Estate- AI Map Box - AI Motion.MP4
     aspectRatio: '9/16',
     driveLink:
-      'https://drive.google.com/drive/folders/1mnVdTa0v3b2S8sJRm3M_46Fm4XltFUw1?usp=drive_link',
+      'https://drive.google.com/drive/folders/1aU4xbi8V_-097NI6mQfcoaTv64rvBWFa?usp=drive_link',
     description:
-      'Ultra-luxury private villa tour and architectural cinematic showcase. Combining 4K vertical social reels and luxury interior walk-throughs with stabilized cinema pacing.',
+      'Next-gen Map Box 3D motion tracking, AI architectural animations, and dynamic real estate reels for JVC, Object 1, and luxury commercial campaigns.',
     images: {
-      col1Top: '/covers/real_estate_o1ne.jpg',
-      col1Bottom: '/covers/emaar_beach.jpg',
-      col2: '/covers/villa_02.jpg',
+      col1Top: '/covers/re_jvc.jpg',
+      col1Bottom: '/covers/re_object1.jpg',
+      col2: '/covers/re_mapbox_01.jpg',
     },
   },
   {
@@ -72,7 +72,7 @@ export interface DriveWorkItem {
   id: string;
   title: string;
   folder: string;
-  category: 'ai' | 'real-estate' | 'sports' | 'commercial' | 'explainer';
+  category: 'ai' | 'ai-motion' | 'real-estate' | 'sports' | 'commercial' | 'explainer';
   fileId: string;
   type: string;
   tag: string;
@@ -170,6 +170,20 @@ export const DRIVE_WORKS: DriveWorkItem[] = [
     resolution: 'FHD (1080×1920)',
   },
   {
+    id: 'work-damac-couture',
+    title: 'Damac Couture by Cavalli',
+    folder: 'Real Estate & Villa',
+    category: 'real-estate',
+    fileId: '1img7EdR-R3xADcEU5ftzlqjvQRX5ebNv',
+    type: '9:16 Luxury Commercial',
+    tag: 'Damac Couture',
+    cover: '/covers/damac_couture.jpg',
+    width: 1080,
+    height: 1920,
+    aspectRatio: '9/16',
+    resolution: 'FHD (1080×1920)',
+  },
+  {
     id: 'work-villa-02',
     title: 'Exclusive Villa 02 Tour',
     folder: 'Real Estate Villa',
@@ -182,6 +196,76 @@ export const DRIVE_WORKS: DriveWorkItem[] = [
     height: 1920,
     aspectRatio: '9/16',
     resolution: '4K UHD (2160×3840)',
+  },
+  {
+    id: 'work-re-mapbox-01',
+    title: 'AI Map Box — Motion 01',
+    folder: 'AI Motion & Map Box',
+    category: 'ai-motion',
+    fileId: '1l2aOsIrIw433kgN0TgyVr17sT17IqkqI',
+    type: '9:16 Map Box Motion',
+    tag: 'Map Box AI',
+    cover: '/covers/re_mapbox_01.jpg',
+    width: 1080,
+    height: 1920,
+    aspectRatio: '9/16',
+    resolution: 'FHD (1080×1920)',
+  },
+  {
+    id: 'work-re-mapbox-02',
+    title: 'AI Map Box — Motion 02',
+    folder: 'AI Motion & Map Box',
+    category: 'ai-motion',
+    fileId: '1o8wKcUUWV6dc3ZSHSahM5p1DjMfYy_Gp',
+    type: '9:16 Map Box Motion',
+    tag: 'Map Box AI',
+    cover: '/covers/re_mapbox_02.jpg',
+    width: 1080,
+    height: 1920,
+    aspectRatio: '9/16',
+    resolution: 'FHD (1080×1920)',
+  },
+  {
+    id: 'work-re-jvc',
+    title: 'Real Estate — JVC Dubai',
+    folder: 'AI Motion & Map Box',
+    category: 'ai-motion',
+    fileId: '1ytIbO9iwKtXYUMGrQureX_nckwRHUHT1',
+    type: '9:16 AI Motion Reel',
+    tag: 'JVC Dubai',
+    cover: '/covers/re_jvc.jpg',
+    width: 1080,
+    height: 1920,
+    aspectRatio: '9/16',
+    resolution: 'FHD (1080×1920)',
+  },
+  {
+    id: 'work-re-object1',
+    title: 'Real Estate — Object 1',
+    folder: 'AI Motion & Map Box',
+    category: 'ai-motion',
+    fileId: '1y4dr0__cU2sclNWJ-uYcZ5a0BtFWwVNl',
+    type: '9:16 AI Motion Reel',
+    tag: 'Object 1',
+    cover: '/covers/re_object1.jpg',
+    width: 1080,
+    height: 1920,
+    aspectRatio: '9/16',
+    resolution: 'FHD (1080×1920)',
+  },
+  {
+    id: 'work-clinic-aimotion',
+    title: 'Clinic — AI Animation & Motion',
+    folder: 'AI Motion & Map Box',
+    category: 'ai-motion',
+    fileId: '1Vhc0JeS0fmkETAHWw4mb1b5bwJQyg5ru',
+    type: '9:16 AI Motion Animation',
+    tag: 'AI Animation',
+    cover: '/covers/clinic_aimotion.jpg',
+    width: 1080,
+    height: 1920,
+    aspectRatio: '9/16',
+    resolution: 'FHD (1080×1920)',
   },
   {
     id: 'work-basketball-reel',
@@ -240,20 +324,6 @@ export const DRIVE_WORKS: DriveWorkItem[] = [
     resolution: 'FHD (1080×1920)',
   },
   {
-    id: 'work-patrick-ta-eyes',
-    title: 'Patrick Ta For Eyes',
-    folder: 'Beauty & Makeup',
-    category: 'commercial',
-    fileId: '1zxq_AsW3LmVW6JBJfHD_CZNGcyhAbYqr',
-    type: '9:16 Beauty Commercial',
-    tag: 'Patrick Ta Beauty',
-    cover: '/covers/patrick_ta_eyes.jpg',
-    width: 1080,
-    height: 1920,
-    aspectRatio: '9/16',
-    resolution: 'FHD (1080×1920)',
-  },
-  {
     id: 'work-child-immunity',
     title: 'Child Immunity Guide',
     folder: 'Healthcare & Medical',
@@ -268,20 +338,6 @@ export const DRIVE_WORKS: DriveWorkItem[] = [
     resolution: 'FHD (1080×1740)',
   },
   {
-    id: 'work-cold-explainer',
-    title: 'Cold & Viral Care Explainer',
-    folder: 'Healthcare & Medical',
-    category: 'explainer',
-    fileId: '1Ftd5BvenumEpKzHFDutqSPZUxT797RTR',
-    type: '9:16 Medical Explainer',
-    tag: 'Cold & Flu Care',
-    cover: '/covers/cold_explainer.jpg',
-    width: 1080,
-    height: 1920,
-    aspectRatio: '9/16',
-    resolution: 'FHD (1080×1920)',
-  },
-  {
     id: 'work-flu-symptoms',
     title: 'Flu Symptoms Identification',
     folder: 'Healthcare & Medical',
@@ -290,34 +346,6 @@ export const DRIVE_WORKS: DriveWorkItem[] = [
     type: '9:16 Clinical Care Reel',
     tag: 'Clinical Care',
     cover: '/covers/flu_symptoms.jpg',
-    width: 1080,
-    height: 1920,
-    aspectRatio: '9/16',
-    resolution: 'FHD (1080×1920)',
-  },
-  {
-    id: 'work-flu-vaccination',
-    title: 'Flu Vaccination Campaign',
-    folder: 'Healthcare & Medical',
-    category: 'explainer',
-    fileId: '1moUftVqmFW_KPOWYvxdOWInWNOrHV-cY',
-    type: '9:16 Public Health Reel',
-    tag: 'Public Health',
-    cover: '/covers/flu_vaccination.jpg',
-    width: 1080,
-    height: 1920,
-    aspectRatio: '9/16',
-    resolution: 'FHD (1080×1920)',
-  },
-  {
-    id: 'work-pediatric-sleep',
-    title: 'Pediatric Sleep Health',
-    folder: 'Healthcare & Medical',
-    category: 'explainer',
-    fileId: '1ywL3IEFOhDE48XHM-ju0uhIddSMVYh19',
-    type: '9:16 Healthcare Explainer',
-    tag: 'Pediatric Care',
-    cover: '/covers/pediatric_sleep.jpg',
     width: 1080,
     height: 1920,
     aspectRatio: '9/16',
@@ -456,7 +484,7 @@ interface ProjectsSectionProps {
 
 export default function ProjectsSection({ onOpenProject }: ProjectsSectionProps) {
   const [activeCategory, setActiveCategory] = useState<
-    'all' | 'real-estate' | 'ai' | 'sports' | 'commercial' | 'explainer'
+    'all' | 'ai-motion' | 'real-estate' | 'ai' | 'sports' | 'commercial' | 'explainer'
   >('all');
 
   const filteredWorks =
@@ -549,11 +577,12 @@ export default function ProjectsSection({ onOpenProject }: ProjectsSectionProps)
           className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12"
         >
           {[
-            { id: 'all', label: 'All Works (17)' },
-            { id: 'real-estate', label: 'Real Estate & Villas (4)' },
-            { id: 'explainer', label: 'Healthcare & Medical (5)' },
-            { id: 'commercial', label: 'Beauty & Luxury (3)' },
+            { id: 'all', label: 'All Works (19)' },
+            { id: 'ai-motion', label: 'AI Motion & Map Box (5)' },
+            { id: 'real-estate', label: 'Real Estate & Villas (5)' },
             { id: 'ai', label: 'AI Video & Cinema (3)' },
+            { id: 'commercial', label: 'Beauty & Luxury (2)' },
+            { id: 'explainer', label: 'Healthcare & Medical (2)' },
             { id: 'sports', label: 'Sports & Fitness (2)' },
           ].map((tab) => (
             <button

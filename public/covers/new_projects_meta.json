@@ -65,19 +65,6 @@
     "aspectRatio": "9/16"
   },
   {
-    "id": "patrick-ta-eyes",
-    "title": "Patrick Ta For Eyes",
-    "folder": "Beauty & Makeup",
-    "category": "commercial",
-    "fileId": "1zxq_AsW3LmVW6JBJfHD_CZNGcyhAbYqr",
-    "filename": "patrick_ta_eyes.jpg",
-    "client": "Patrick Ta Beauty",
-    "tag": "Beauty",
-    "width": 1080,
-    "height": 1920,
-    "aspectRatio": "9/16"
-  },
-  {
     "id": "child-immunity",
     "title": "Child Immunity Guide",
     "folder": "Healthcare & Medical",
@@ -91,19 +78,6 @@
     "aspectRatio": "9/16"
   },
   {
-    "id": "cold-explainer",
-    "title": "Cold & Viral Care Explainer",
-    "folder": "Healthcare & Medical",
-    "category": "explainer",
-    "fileId": "1Ftd5BvenumEpKzHFDutqSPZUxT797RTR",
-    "filename": "cold_explainer.jpg",
-    "client": "Health & Care",
-    "tag": "Cold & Flu Care",
-    "width": 1080,
-    "height": 1920,
-    "aspectRatio": "9/16"
-  },
-  {
     "id": "flu-symptoms",
     "title": "Flu Symptoms Identification",
     "folder": "Healthcare & Medical",
@@ -112,32 +86,6 @@
     "filename": "flu_symptoms.jpg",
     "client": "Clinical Care",
     "tag": "Clinical Care",
-    "width": 1080,
-    "height": 1920,
-    "aspectRatio": "9/16"
-  },
-  {
-    "id": "flu-vaccination",
-    "title": "Flu Vaccination Campaign",
-    "folder": "Healthcare & Medical",
-    "category": "explainer",
-    "fileId": "1moUftVqmFW_KPOWYvxdOWInWNOrHV-cY",
-    "filename": "flu_vaccination.jpg",
-    "client": "Public Health",
-    "tag": "Public Health",
-    "width": 1080,
-    "height": 1920,
-    "aspectRatio": "9/16"
-  },
-  {
-    "id": "pediatric-sleep",
-    "title": "Pediatric Sleep Health",
-    "folder": "Healthcare & Medical",
-    "category": "explainer",
-    "fileId": "1ywL3IEFOhDE48XHM-ju0uhIddSMVYh19",
-    "filename": "pediatric_sleep.jpg",
-    "client": "Pediatric Care",
-    "tag": "Pediatric Care",
     "width": 1080,
     "height": 1920,
     "aspectRatio": "9/16"
@@ -182,6 +130,19 @@
     "aspectRatio": "9/16"
   },
   {
+    "id": "damac-couture",
+    "title": "Damac Couture by Cavalli",
+    "folder": "Real Estate & Villa",
+    "category": "real-estate",
+    "fileId": "1img7EdR-R3xADcEU5ftzlqjvQRX5ebNv",
+    "filename": "damac_couture.jpg",
+    "client": "Damac Properties",
+    "tag": "Damac Couture",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
     "id": "villa-02",
     "title": "Exclusive Villa 02 Tour",
     "folder": "Real Estate Villa",
@@ -190,6 +151,71 @@
     "filename": "villa_02.jpg",
     "client": "Private Villa Client",
     "tag": "Luxury Villa",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "re-mapbox-01",
+    "title": "AI Map Box \u2014 Motion 01",
+    "folder": "AI Motion & Map Box",
+    "category": "ai-motion",
+    "fileId": "1l2aOsIrIw433kgN0TgyVr17sT17IqkqI",
+    "filename": "re_mapbox_01.jpg",
+    "client": "Real Estate Map Box",
+    "tag": "Map Box AI",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "re-mapbox-02",
+    "title": "AI Map Box \u2014 Motion 02",
+    "folder": "AI Motion & Map Box",
+    "category": "ai-motion",
+    "fileId": "1o8wKcUUWV6dc3ZSHSahM5p1DjMfYy_Gp",
+    "filename": "re_mapbox_02.jpg",
+    "client": "Real Estate Map Box",
+    "tag": "Map Box AI",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "re-jvc",
+    "title": "Real Estate \u2014 JVC Dubai",
+    "folder": "AI Motion & Map Box",
+    "category": "ai-motion",
+    "fileId": "1ytIbO9iwKtXYUMGrQureX_nckwRHUHT1",
+    "filename": "re_jvc.jpg",
+    "client": "JVC Dubai",
+    "tag": "JVC Dubai",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "re-object1",
+    "title": "Real Estate \u2014 Object 1",
+    "folder": "AI Motion & Map Box",
+    "category": "ai-motion",
+    "fileId": "1y4dr0__cU2sclNWJ-uYcZ5a0BtFWwVNl",
+    "filename": "re_object1.jpg",
+    "client": "Object 1 Development",
+    "tag": "Object 1",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "clinic-aimotion",
+    "title": "Clinic \u2014 AI Animation & Motion",
+    "folder": "AI Motion & Map Box",
+    "category": "ai-motion",
+    "fileId": "1Vhc0JeS0fmkETAHWw4mb1b5bwJQyg5ru",
+    "filename": "clinic_aimotion.jpg",
+    "client": "Medical AI Animation",
+    "tag": "AI Animation",
     "width": 1080,
     "height": 1920,
     "aspectRatio": "9/16"
