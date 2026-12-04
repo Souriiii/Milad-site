@@ -245,5 +245,44 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": "9/16"
+  },
+  {
+    "id": "miami-to-dubai",
+    "title": "Miami to Dubai",
+    "folder": "AI Motion & Map Box",
+    "category": "ai-motion",
+    "fileId": "1VVNjvbcNLXdjO9P5F8Oka54pnwR4lEvd",
+    "filename": "miami_to_dubai.jpg",
+    "client": "Real Estate AI Motion",
+    "tag": "Miami \u00b7 Dubai",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "play-match",
+    "title": "Play Match",
+    "folder": "AI Motion & Map Box",
+    "category": "ai-motion",
+    "fileId": "1iNUTh__q113j3D7MduaKmF8W7r7VgQlU",
+    "filename": "play_match.jpg",
+    "client": "Real Estate AI Motion",
+    "tag": "AI Motion",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "ranking-developer",
+    "title": "Ranking Developer",
+    "folder": "AI Motion & Map Box",
+    "category": "ai-motion",
+    "fileId": "14G6fAVJSAx0usRx6uRLsZcilzTIo5DDp",
+    "filename": "ranking_developer.jpg",
+    "client": "Real Estate AI Motion",
+    "tag": "Real Estate AI",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
   }
 ]

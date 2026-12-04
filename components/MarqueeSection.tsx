@@ -83,6 +83,13 @@ const ROW_1_VIDEOS: MarqueeVideoItem[] = [
     videoSrc: '/videos/the_edit_meras.mp4',
     poster: '/covers/the_edit_meras.jpg',
   },
+  {
+    id: 'vid-miami-to-dubai',
+    title: 'Miami to Dubai',
+    tag: 'AI Motion Reel',
+    videoSrc: '/videos/miami_to_dubai.mp4',
+    poster: '/covers/miami_to_dubai.jpg',
+  },
 ];
 
 const ROW_2_VIDEOS: MarqueeVideoItem[] = [
@@ -94,11 +101,25 @@ const ROW_2_VIDEOS: MarqueeVideoItem[] = [
     poster: '/covers/re_mapbox_02.jpg',
   },
   {
+    id: 'vid-play-match',
+    title: 'Play Match',
+    tag: 'AI Motion',
+    videoSrc: '/videos/play_match.mp4',
+    poster: '/covers/play_match.jpg',
+  },
+  {
     id: 'vid-re-object1',
     title: 'Real Estate — Object 1',
     tag: 'AI Motion Reel',
     videoSrc: '/videos/re_object1.mp4',
     poster: '/covers/re_object1.jpg',
+  },
+  {
+    id: 'vid-ranking-developer',
+    title: 'Ranking Developer',
+    tag: 'Real Estate AI',
+    videoSrc: '/videos/ranking_developer.mp4',
+    poster: '/covers/ranking_developer.jpg',
   },
   {
     id: 'vid-zombie-story-love',
