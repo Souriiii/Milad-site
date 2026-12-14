@@ -90,6 +90,20 @@ const ROW_1_VIDEOS: MarqueeVideoItem[] = [
     videoSrc: '/videos/miami_to_dubai.mp4',
     poster: '/covers/miami_to_dubai.jpg',
   },
+  {
+    id: 'vid-teaser-tga-2026',
+    title: 'Teaser — The Game Awards 2026',
+    tag: 'Blender & DaVinci',
+    videoSrc: '/videos/teaser_tga_2026.mp4',
+    poster: '/covers/teaser_tga_2026.jpg',
+  },
+  {
+    id: 'vid-chart-re-offices',
+    title: 'Chart Real Estate — Offices',
+    tag: 'AI Motion Reel',
+    videoSrc: '/videos/chart_re_offices.mp4',
+    poster: '/covers/chart_re_offices.jpg',
+  },
 ];
 
 const ROW_2_VIDEOS: MarqueeVideoItem[] = [
@@ -101,11 +115,25 @@ const ROW_2_VIDEOS: MarqueeVideoItem[] = [
     poster: '/covers/re_mapbox_02.jpg',
   },
   {
+    id: 'vid-the-game-awards-2026',
+    title: 'The Game Awards 2026',
+    tag: 'YouTube 16:9',
+    videoSrc: '/videos/the_game_awards_2026.mp4',
+    poster: '/covers/the_game_awards_2026.jpg',
+  },
+  {
     id: 'vid-play-match',
     title: 'Play Match',
     tag: 'AI Motion',
     videoSrc: '/videos/play_match.mp4',
     poster: '/covers/play_match.jpg',
+  },
+  {
+    id: 'vid-youtube-witcher-4',
+    title: 'The Witcher 4 — Deep Dive',
+    tag: 'YouTube 16:9',
+    videoSrc: '/videos/youtube_witcher_4.mp4',
+    poster: '/covers/youtube_witcher_4.jpg',
   },
   {
     id: 'vid-re-object1',

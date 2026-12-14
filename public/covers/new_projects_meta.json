@@ -284,5 +284,57 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": "9/16"
+  },
+  {
+    "id": "chart-re-offices",
+    "title": "Chart Real Estate \u2014 Offices",
+    "folder": "AI Motion & Map Box",
+    "category": "ai-motion",
+    "fileId": "1_WwHLfUdUDKKTV8BxCWkO2fAioCzeQWJ",
+    "filename": "chart_re_offices.jpg",
+    "client": "Real Estate AI Motion",
+    "tag": "Office Market AI",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "teaser-tga-2026",
+    "title": "Teaser \u2014 The Game Awards 2026",
+    "folder": "Blender \u00b7 Claude \u00b7 DaVinci",
+    "category": "youtube-3d",
+    "fileId": "10twnutQonOV0eXKcINP--KXChQ6UbinS",
+    "filename": "teaser_tga_2026.jpg",
+    "client": "Blender & DaVinci",
+    "tag": "Blender & DaVinci",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "the-game-awards-2026",
+    "title": "The Game Awards 2026",
+    "folder": "YouTube Productions",
+    "category": "youtube-3d",
+    "fileId": "1bg9DS6MvMSBUNh9ahiXiQccXTJmwaVqM",
+    "filename": "the_game_awards_2026.jpg",
+    "client": "YouTube Feature",
+    "tag": "YouTube 16:9",
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": "16/9"
+  },
+  {
+    "id": "youtube-witcher-4",
+    "title": "The Witcher 4 \u2014 Deep Dive",
+    "folder": "YouTube Productions",
+    "category": "youtube-3d",
+    "fileId": "1u4E5lcCOTyqzM912fzfuLKeLK3pQaK9p",
+    "filename": "youtube_witcher_4.jpg",
+    "client": "YouTube Feature",
+    "tag": "YouTube 16:9",
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": "16/9"
   }
 ]

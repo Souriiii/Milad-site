@@ -50,20 +50,20 @@ export const FEATURED_PROJECTS: ProjectData[] = [
   {
     id: 'project-3',
     number: '03',
-    title: 'F1 AI Cinema & Meraas',
-    category: 'AI Cinema & Motion Narratives',
-    client: 'Meraas & AI Creative Lab',
+    title: '3D, YouTube & AI Cinema',
+    category: 'Blender · DaVinci · YouTube',
+    client: 'YouTube & 3D Cinema Lab',
     location: 'Dubai & International',
-    driveFileId: '1V4bNzNHapab1FrRN8NzA4gTw-EbuQMaP', // F1.MOV
+    driveFileId: '10twnutQonOV0eXKcINP--KXChQ6UbinS', // Teaser The Game Awards 2026.mp4
     aspectRatio: '9/16',
     driveLink:
-      'https://drive.google.com/drive/folders/1iKX-FzbTAuqwJv0BeRHRoq6QZtdUF9_k?usp=drive_link',
+      'https://drive.google.com/drive/folders/15hDvU2tiVjCUKEIQnHRMPCK777RZFOh8?usp=drive_link',
     description:
-      'High-octane AI Formula 1 cinema concept, Meraas lifestyle commercial cuts, and creative narrative filmmaking. Mastered with dynamic audio mixing and generative motion enhancements.',
+      'Long-form YouTube cinema productions, Blender 3D workflows, and AI visual narratives including The Game Awards 2026, The Witcher 4, and Formula 1 AI concepts.',
     images: {
-      col1Top: '/covers/the_edit_meras.jpg',
-      col1Bottom: '/covers/zombie_story_love.jpg',
-      col2: '/covers/f1_ai.jpg',
+      col1Top: '/covers/the_game_awards_2026.jpg',
+      col1Bottom: '/covers/youtube_witcher_4.jpg',
+      col2: '/covers/teaser_tga_2026.jpg',
     },
   },
 ];
@@ -72,7 +72,7 @@ export interface DriveWorkItem {
   id: string;
   title: string;
   folder: string;
-  category: 'ai' | 'ai-motion' | 'real-estate' | 'sports' | 'commercial' | 'explainer';
+  category: 'youtube-3d' | 'ai' | 'ai-motion' | 'real-estate' | 'sports' | 'commercial' | 'explainer';
   fileId: string;
   type: string;
   tag: string;
@@ -310,6 +310,62 @@ export const DRIVE_WORKS: DriveWorkItem[] = [
     resolution: 'FHD (1080×1920)',
   },
   {
+    id: 'work-chart-re-offices',
+    title: 'Chart Real Estate — Offices',
+    folder: 'AI Motion & Map Box',
+    category: 'ai-motion',
+    fileId: '1_WwHLfUdUDKKTV8BxCWkO2fAioCzeQWJ',
+    type: '9:16 Data & AI Motion Reel',
+    tag: 'Office Market AI',
+    cover: '/covers/chart_re_offices.jpg',
+    width: 1080,
+    height: 1920,
+    aspectRatio: '9/16',
+    resolution: 'FHD (1080×1920)',
+  },
+  {
+    id: 'work-teaser-tga-2026',
+    title: 'Teaser — The Game Awards 2026',
+    folder: 'Blender · Claude · DaVinci',
+    category: 'youtube-3d',
+    fileId: '10twnutQonOV0eXKcINP--KXChQ6UbinS',
+    type: '9:16 3D Blender Teaser',
+    tag: 'Blender & DaVinci',
+    cover: '/covers/teaser_tga_2026.jpg',
+    width: 1080,
+    height: 1920,
+    aspectRatio: '9/16',
+    resolution: 'FHD (1080×1920)',
+  },
+  {
+    id: 'work-the-game-awards-2026',
+    title: 'The Game Awards 2026',
+    folder: 'YouTube Productions',
+    category: 'youtube-3d',
+    fileId: '1bg9DS6MvMSBUNh9ahiXiQccXTJmwaVqM',
+    type: '16:9 YouTube Feature',
+    tag: 'YouTube 16:9',
+    cover: '/covers/the_game_awards_2026.jpg',
+    width: 1920,
+    height: 1080,
+    aspectRatio: '16/9',
+    resolution: '16:9 FHD (1920×1080)',
+  },
+  {
+    id: 'work-youtube-witcher-4',
+    title: 'The Witcher 4 — Deep Dive',
+    folder: 'YouTube Productions',
+    category: 'youtube-3d',
+    fileId: '1u4E5lcCOTyqzM912fzfuLKeLK3pQaK9p',
+    type: '16:9 YouTube Feature',
+    tag: 'YouTube 16:9',
+    cover: '/covers/youtube_witcher_4.jpg',
+    width: 1920,
+    height: 1080,
+    aspectRatio: '16/9',
+    resolution: '16:9 FHD (1920×1080)',
+  },
+  {
     id: 'work-basketball-reel',
     title: 'Basketball Energy Reel',
     folder: 'Sports & Fitness',
@@ -526,7 +582,7 @@ interface ProjectsSectionProps {
 
 export default function ProjectsSection({ onOpenProject }: ProjectsSectionProps) {
   const [activeCategory, setActiveCategory] = useState<
-    'all' | 'ai-motion' | 'real-estate' | 'ai' | 'sports' | 'commercial' | 'explainer'
+    'all' | 'ai-motion' | 'real-estate' | 'youtube-3d' | 'ai' | 'sports' | 'commercial' | 'explainer'
   >('all');
 
   const filteredWorks =
@@ -619,9 +675,10 @@ export default function ProjectsSection({ onOpenProject }: ProjectsSectionProps)
           className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12"
         >
           {[
-            { id: 'all', label: 'All Works (22)' },
-            { id: 'ai-motion', label: 'AI Motion & Map Box (8)' },
+            { id: 'all', label: 'All Works (26)' },
+            { id: 'ai-motion', label: 'AI Motion & Map Box (9)' },
             { id: 'real-estate', label: 'Real Estate & Villas (5)' },
+            { id: 'youtube-3d', label: 'YouTube & Blender 3D (3)' },
             { id: 'ai', label: 'AI Video & Cinema (3)' },
             { id: 'commercial', label: 'Beauty & Luxury (2)' },
             { id: 'explainer', label: 'Healthcare & Medical (2)' },
