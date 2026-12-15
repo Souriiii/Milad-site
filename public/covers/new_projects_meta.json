@@ -336,5 +336,44 @@
     "width": 1920,
     "height": 1080,
     "aspectRatio": "16/9"
+  },
+  {
+    "id": "chart-re-part02",
+    "title": "Chart Real Estate \u2014 Part 02",
+    "folder": "AI Motion & Map Box",
+    "category": "ai-motion",
+    "fileId": "1Ct36y_CwF49N2ICIoiEWAOALpY-AJrcj",
+    "filename": "chart_re_part02.jpg",
+    "client": "Real Estate AI Motion",
+    "tag": "Office Chart Pt.2",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "chart-re-part02-cut2",
+    "title": "Chart Real Estate \u2014 Part 02 (Edit II)",
+    "folder": "AI Motion & Map Box",
+    "category": "ai-motion",
+    "fileId": "1-DtA7LgGg3vTSCR9SLKxeKC7wWdfsNGR",
+    "filename": "chart_re_part02_v2.jpg",
+    "client": "Real Estate AI Motion",
+    "tag": "Market Data AI",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "palm-springs",
+    "title": "Palm Springs \u2014 AI Motion",
+    "folder": "AI Motion & Map Box",
+    "category": "ai-motion",
+    "fileId": "1uRiURiYQ7GSWekr7DrZrRYunsguMu4V6",
+    "filename": "palm_springs.jpg",
+    "client": "Real Estate AI Motion",
+    "tag": "Palm Springs",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
   }
 ]

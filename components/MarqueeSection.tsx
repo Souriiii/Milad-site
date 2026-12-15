@@ -104,6 +104,20 @@ const ROW_1_VIDEOS: MarqueeVideoItem[] = [
     videoSrc: '/videos/chart_re_offices.mp4',
     poster: '/covers/chart_re_offices.jpg',
   },
+  {
+    id: 'vid-palm-springs',
+    title: 'Palm Springs — AI Motion',
+    tag: 'Palm Springs',
+    videoSrc: '/videos/palm_springs.mp4',
+    poster: '/covers/palm_springs.jpg',
+  },
+  {
+    id: 'vid-chart-re-part02',
+    title: 'Chart Real Estate — Part 02',
+    tag: 'Market Data AI',
+    videoSrc: '/videos/chart_re_part02.mp4',
+    poster: '/covers/chart_re_part02.jpg',
+  },
 ];
 
 const ROW_2_VIDEOS: MarqueeVideoItem[] = [
@@ -197,6 +211,13 @@ const ROW_2_VIDEOS: MarqueeVideoItem[] = [
     tag: 'Action Cut',
     videoSrc: '/videos/gym_fitness_reel.mp4',
     poster: '/covers/gym_fitness_reel.jpg',
+  },
+  {
+    id: 'vid-chart-re-part02-v2',
+    title: 'Chart Real Estate — Part 02 (Edit II)',
+    tag: 'Office Chart Pt.2',
+    videoSrc: '/videos/chart_re_part02_v2.mp4',
+    poster: '/covers/chart_re_part02_v2.jpg',
   },
 ];
 
