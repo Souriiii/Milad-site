@@ -118,6 +118,13 @@ const ROW_1_VIDEOS: MarqueeVideoItem[] = [
     videoSrc: '/videos/chart_re_part02.mp4',
     poster: '/covers/chart_re_part02.jpg',
   },
+  {
+    id: 'vid-davoud-16-dec',
+    title: 'Davoud — EIVAN Properties',
+    tag: 'EIVAN Properties',
+    videoSrc: '/videos/davoud_16_dec.mp4',
+    poster: '/covers/davoud_16_dec.jpg',
+  },
 ];
 
 const ROW_2_VIDEOS: MarqueeVideoItem[] = [
@@ -218,6 +225,13 @@ const ROW_2_VIDEOS: MarqueeVideoItem[] = [
     tag: 'Office Chart Pt.2',
     videoSrc: '/videos/chart_re_part02_v2.mp4',
     poster: '/covers/chart_re_part02_v2.jpg',
+  },
+  {
+    id: 'vid-reza-zareh-turkish',
+    title: 'Reza Zareh — Turkish Edit',
+    tag: 'Turkish Market',
+    videoSrc: '/videos/reza_zareh_turkish.mp4',
+    poster: '/covers/reza_zareh_turkish.jpg',
   },
 ];
 

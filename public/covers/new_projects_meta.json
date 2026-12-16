@@ -375,5 +375,31 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": "9/16"
+  },
+  {
+    "id": "davoud-16-dec",
+    "title": "Davoud \u2014 EIVAN Properties",
+    "folder": "Real Estate Commercial",
+    "category": "real-estate",
+    "fileId": "1OQEq8hLSkMxFTKgH3ty3qzpdwbAB2W1P",
+    "filename": "davoud_16_dec.jpg",
+    "client": "EIVAN Properties",
+    "tag": "EIVAN Properties",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "reza-zareh-turkish",
+    "title": "Reza Zareh \u2014 Turkish Edit",
+    "folder": "Real Estate Commercial",
+    "category": "real-estate",
+    "fileId": "1DeYkINwRPXf6kSfDUxCZtsMk_vBAyheD",
+    "filename": "reza_zareh_turkish.jpg",
+    "client": "Real Estate Commercial",
+    "tag": "Turkish Market",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
   }
 ]
