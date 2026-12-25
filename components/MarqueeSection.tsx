@@ -56,11 +56,11 @@ const ROW_1_VIDEOS: MarqueeVideoItem[] = [
     poster: '/covers/beach_front_emaar.jpg',
   },
   {
-    id: 'vid-child-immunity',
-    title: 'Child Immunity Guide',
-    tag: 'Healthcare & Immunity',
-    videoSrc: '/videos/child_immunity.mp4',
-    poster: '/covers/child_immunity.jpg',
+    id: 'vid-clinic-01',
+    title: 'Clinic 01 — Healthcare Reel',
+    tag: 'Clinic Series',
+    videoSrc: '/videos/clinic_01.mp4',
+    poster: '/covers/clinic_01.jpg',
   },
   {
     id: 'vid-villa-02',
@@ -199,11 +199,11 @@ const ROW_2_VIDEOS: MarqueeVideoItem[] = [
     poster: '/covers/emaar_beach.jpg',
   },
   {
-    id: 'vid-flu-symptoms',
-    title: 'Flu Symptoms Identification',
+    id: 'vid-clinic-flu',
+    title: 'Clinic — Pediatric Care Guide',
     tag: 'Clinical Care',
-    videoSrc: '/videos/flu_symptoms.mp4',
-    poster: '/covers/flu_symptoms.jpg',
+    videoSrc: '/videos/clinic_flu.mp4',
+    poster: '/covers/clinic_flu.jpg',
   },
   {
     id: 'vid-real-estate-o1ne',
