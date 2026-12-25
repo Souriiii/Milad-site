@@ -84,11 +84,11 @@ const ROW_1_VIDEOS: MarqueeVideoItem[] = [
     poster: '/covers/the_edit_meras.jpg',
   },
   {
-    id: 'vid-miami-to-dubai',
-    title: 'Miami to Dubai',
-    tag: 'AI Motion Reel',
-    videoSrc: '/videos/miami_to_dubai.mp4',
-    poster: '/covers/miami_to_dubai.jpg',
+    id: 'vid-melika',
+    title: 'Melika — Dubai Real Estate',
+    tag: 'Off-Plan Dubai',
+    videoSrc: '/videos/melika.mp4',
+    poster: '/covers/melika.jpg',
   },
   {
     id: 'vid-teaser-tga-2026',
@@ -120,7 +120,7 @@ const ROW_1_VIDEOS: MarqueeVideoItem[] = [
   },
   {
     id: 'vid-davoud-16-dec',
-    title: 'Davoud — EIVAN Properties',
+    title: 'Davoud — EIVAN Contract',
     tag: 'EIVAN Properties',
     videoSrc: '/videos/davoud_16_dec.mp4',
     poster: '/covers/davoud_16_dec.jpg',
@@ -178,11 +178,11 @@ const ROW_2_VIDEOS: MarqueeVideoItem[] = [
     poster: '/covers/zombie_story_love.jpg',
   },
   {
-    id: 'vid-clinic-aimotion',
-    title: 'Clinic — AI Animation & Motion',
-    tag: 'AI Animation',
-    videoSrc: '/videos/clinic_aimotion.mp4',
-    poster: '/covers/clinic_aimotion.jpg',
+    id: 'vid-meysam-investor',
+    title: 'Meysam — Global Investor',
+    tag: 'Investor Reel',
+    videoSrc: '/videos/meysam_investor.mp4',
+    poster: '/covers/meysam_investor.jpg',
   },
   {
     id: 'vid-kerastase-product',

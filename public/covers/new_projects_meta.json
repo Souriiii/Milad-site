@@ -208,19 +208,6 @@
     "aspectRatio": "9/16"
   },
   {
-    "id": "clinic-aimotion",
-    "title": "Clinic \u2014 AI Animation & Motion",
-    "folder": "AI Motion & Map Box",
-    "category": "ai-motion",
-    "fileId": "1Vhc0JeS0fmkETAHWw4mb1b5bwJQyg5ru",
-    "filename": "clinic_aimotion.jpg",
-    "client": "Medical AI Animation",
-    "tag": "AI Animation",
-    "width": 1080,
-    "height": 1920,
-    "aspectRatio": "9/16"
-  },
-  {
     "id": "basketball-reel",
     "title": "Basketball Energy Reel",
     "folder": "Sports & Fitness",
@@ -242,19 +229,6 @@
     "filename": "gym_fitness_reel.jpg",
     "client": "Fitness Brand",
     "tag": "Power & Rhythm",
-    "width": 1080,
-    "height": 1920,
-    "aspectRatio": "9/16"
-  },
-  {
-    "id": "miami-to-dubai",
-    "title": "Miami to Dubai",
-    "folder": "AI Motion & Map Box",
-    "category": "ai-motion",
-    "fileId": "1VVNjvbcNLXdjO9P5F8Oka54pnwR4lEvd",
-    "filename": "miami_to_dubai.jpg",
-    "client": "Real Estate AI Motion",
-    "tag": "Miami \u00b7 Dubai",
     "width": 1080,
     "height": 1920,
     "aspectRatio": "9/16"
@@ -378,7 +352,7 @@
   },
   {
     "id": "davoud-16-dec",
-    "title": "Davoud \u2014 EIVAN Properties",
+    "title": "Davoud \u2014 EIVAN Contract",
     "folder": "Real Estate Commercial",
     "category": "real-estate",
     "fileId": "1OQEq8hLSkMxFTKgH3ty3qzpdwbAB2W1P",
@@ -398,6 +372,32 @@
     "filename": "reza_zareh_turkish.jpg",
     "client": "Real Estate Commercial",
     "tag": "Turkish Market",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "melika",
+    "title": "Melika \u2014 Dubai Real Estate",
+    "folder": "Real Estate Commercial",
+    "category": "real-estate",
+    "fileId": "1_MxcCWc-WK0uiVbjNpee8RX7-sbmSc03",
+    "filename": "melika.jpg",
+    "client": "Real Estate Commercial",
+    "tag": "Off-Plan Dubai",
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9/16"
+  },
+  {
+    "id": "meysam-investor",
+    "title": "Meysam \u2014 Global Investor",
+    "folder": "Real Estate Commercial",
+    "category": "real-estate",
+    "fileId": "1xK2qgAMx5T-OtaQi_TeFu52YiQOY3hf7",
+    "filename": "meysam_investor.jpg",
+    "client": "Real Estate Commercial",
+    "tag": "Investor Reel",
     "width": 1080,
     "height": 1920,
     "aspectRatio": "9/16"
